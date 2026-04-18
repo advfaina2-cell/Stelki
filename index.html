@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Лендинг консультации по снижению боли и усталости в ногах через грамотную поддержку стопы.">
+  <meta name="theme-color" content="#1f7a3a">
+  <meta property="og:title" content="Здоровье ног без боли">
+  <meta property="og:description" content="Приветственный лендинг с формой заявки и готовой структурой проекта.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+  <title>Здоровье ног без боли</title>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="На главную">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span>
+          <strong class="brand__title">Здоровье ног без боли</strong>
+          <small class="small muted">простое решение для повседневной ходьбы</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#welcome">Приветствие</a>
+        <a href="#symptoms">Симптомы</a>
+        <a href="#solution">Решение</a>
+        <a href="#consult">Заявка</a>
+      </nav>
+      <a class="btn btn--ghost" href="#consult">Оставить заявку</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="section" id="welcome" aria-label="Приветствие">
+      <div class="card greeting">
+        <p class="badge">Добро пожаловать</p>
+        <h1>Рады видеть вас на странице «Здоровье ног без боли»</h1>
+        <p class="muted">
+          Здесь вы получите понятное и бережное сопровождение: как снизить дискомфорт в ногах,
+          подобрать поддержку стопы и вернуть легкость в повседневной ходьбе.
+        </p>
+        <div class="hero__cta">
+          <a class="btn" href="#consult">Получить консультацию</a>
+          <a class="btn btn--ghost" href="#solution">Узнать решение</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Первый экран">
+      <div class="grid">
+        <div class="card">
+          <h2>Как уменьшить боль и усталость в ногах без сложных процедур</h2>
+          <p class="muted">
+            Часто проблема не в возрасте, а в распределении нагрузки на стопу.
+            Когда опора становится правильнее, легче коленям, голеням и пояснице.
+          </p>
+          <div class="kpi">
+            <div class="mini"><b>Комфорт</b><span class="muted">меньше тяжести к вечеру</span></div>
+            <div class="mini"><b>Поддержка</b><span class="muted">стабильная опора в обуви</span></div>
+            <div class="mini"><b>Повседневно</b><span class="muted">для обычного режима дня</span></div>
+            <div class="mini"><b>Понятно</b><span class="muted">без сложной терминологии</span></div>
+          </div>
+        </div>
+
+        <aside class="card" aria-label="О специалисте">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">ИМ</div>
+            <div>
+              <p class="profile__name">[ВАШЕ ИМЯ]</p>
+              <p class="muted small">консультация и подбор решения</p>
+            </div>
+          </div>
+          <hr class="divider">
+          <p class="note">
+            <b>Важно.</b> Это не медицинская диагностика.
+            Консультация помогает определить, подходит ли вам подход и с чего начать.
+          </p>
+          <ul class="list small">
+            <li>Время: 5-10 минут</li>
+            <li>Формат: чат или звонок</li>
+            <li>Нужно: коротко описать ощущения</li>
+          </ul>
+          <a class="btn" href="#consult">Записаться</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="symptoms">
+      <div class="card">
+        <h2>Знакомые симптомы</h2>
+        <ul class="list">
+          <li>боль в коленях или стопах</li>
+          <li>отеки и тяжесть к вечеру</li>
+          <li>сложнее подниматься по лестнице</li>
+          <li>судороги и дискомфорт ночью</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="solution">
+      <div class="card">
+        <h2>Как выглядит решение</h2>
+        <ol class="list">
+          <li>Вы оставляете заявку в форме ниже.</li>
+          <li>Мы уточняем ваши симптомы и образ жизни.</li>
+          <li>Вы получаете рекомендацию по поддержке стопы и обуви.</li>
+          <li>Решаете в комфортном для вас темпе.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="consult" aria-label="Форма заявки">
+      <div class="card">
+        <h2>Получить консультацию</h2>
+        <p class="muted">Оставьте контакты, и я свяжусь удобным способом.</p>
+        <form class="form" id="leadForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="name">Имя</label>
+              <input id="name" name="name" autocomplete="name" required placeholder="Например, Ирина">
+              <div class="help" id="nameHelp">Обязательно</div>
+            </div>
+            <div>
+              <label for="contact">Телефон или Telegram</label>
+              <input id="contact" name="contact" autocomplete="tel" required placeholder="+7... или @username">
+              <div class="help" id="contactHelp">Обязательно</div>
+            </div>
+          </div>
+
+          <label for="msg">Коротко о ситуации (необязательно)</label>
+          <textarea id="msg" name="msg" placeholder="Например: тяжесть к вечеру, боль в коленях"></textarea>
+
+          <div class="form__actions">
+            <button class="btn" type="submit">Отправить заявку</button>
+            <a class="btn btn--ghost" href="#top">Наверх</a>
+          </div>
+          <p class="help">Демо-режим: данные сохраняются только локально в браузере.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="muted">© <span id="year"></span> [ВАШЕ ИМЯ]. Материал носит информационный характер.</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./js/main.js"></script>
+</body>
+</html>
